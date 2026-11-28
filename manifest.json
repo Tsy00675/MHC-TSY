@@ -1,0 +1,9 @@
+{
+  "name": "ระบบติดตามนัดสุขภาพจิต ท่าสองยาง",
+  "short_name": "TSY MentalHealth",
+  "start_url": "./Index.html",
+  "display": "standalone",
+  "background_color": "#ecfdf5",
+  "theme_color": "#059669",
+  "orientation": "any"
+}
